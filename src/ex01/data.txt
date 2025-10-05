@@ -1,0 +1,3 @@
+junior, 6, 1
+middle, 20, 2
+senior, 9, 3
